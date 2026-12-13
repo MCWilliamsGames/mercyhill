@@ -1,0 +1,13 @@
+{
+ "appId": "com.mcwilliamsgames.mercyhill",
+ "appName": "Mercy Hill Sanatorium",
+ "backgroundColor": "#0D0F16",
+ "ios": {
+  "contentInset": "never",
+  "preferredContentMode": "mobile"
+ },
+ "server": {
+  "androidScheme": "https"
+ },
+ "webDir": "www"
+}
